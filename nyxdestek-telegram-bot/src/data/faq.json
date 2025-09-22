@@ -1,0 +1,28 @@
+{
+  "faqs": [
+    {
+      "question": "Bot nasıl çalışır?",
+      "answer": "Bot, Telegram üzerinden komutlar alarak çalışır. /start komutunu kullanarak botu başlatabilirsiniz."
+    },
+    {
+      "question": "Ürünleri nasıl satın alabilirim?",
+      "answer": "Ürünleri görüntülemek için /products komutunu kullanın. Satın almak istediğiniz ürünün 'Satın Al' butonuna tıklayın."
+    },
+    {
+      "question": "Ödeme bilgilerini nasıl alabilirim?",
+      "answer": "Ödeme bilgilerini almak için /payment komutunu kullanabilirsiniz. IBAN bilgileri burada sağlanacaktır."
+    },
+    {
+      "question": "Lisans kodunu ne zaman alırım?",
+      "answer": "Ödeme onaylandıktan sonra lisans kodunuz otomatik olarak gönderilecektir."
+    },
+    {
+      "question": "Destek talebi nasıl oluşturabilirim?",
+      "answer": "Destek talebi oluşturmak için 'yardım' yazabilirsiniz. Bu, destek ekibimizle iletişime geçmenizi sağlar."
+    },
+    {
+      "question": "Sıkça Sorulan Sorular nerede?",
+      "answer": "Sıkça Sorulan Sorulara erişmek için /faq komutunu kullanabilirsiniz."
+    }
+  ]
+}
